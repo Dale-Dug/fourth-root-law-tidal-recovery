@@ -1,0 +1,54 @@
+{
+  "producer": "collision_cas.py",
+  "sympy_version": "1.14.0",
+  "coordinate_order": [
+    "t",
+    "z",
+    "x",
+    "y"
+  ],
+  "metric": "Matrix([[-1, 0, 0, 0], [0, d(t, z)**2, 0, 0], [0, 0, exp(2*B(t, z) + 2*P(t, z)), 0], [0, 0, 0, exp(2*B(t, z) - 2*P(t, z))]])",
+  "checks": {
+    "ricci_00": true,
+    "ricci_01": true,
+    "ricci_02": true,
+    "ricci_03": true,
+    "ricci_10": true,
+    "ricci_11": true,
+    "ricci_12": true,
+    "ricci_13": true,
+    "ricci_20": true,
+    "ricci_21": true,
+    "ricci_22": true,
+    "ricci_23": true,
+    "ricci_30": true,
+    "ricci_31": true,
+    "ricci_32": true,
+    "ricci_33": true,
+    "fibre_plus_under_evolution": true,
+    "fibre_minus_under_evolution": true,
+    "scalar_under_evolution": true,
+    "incoming_rosen_all_ricci_components": true,
+    "nonaffine_geodesic_component_0": true,
+    "nonaffine_geodesic_component_1": true,
+    "nonaffine_geodesic_component_2": true,
+    "collision_constant_exact": true
+  },
+  "all_passed": true,
+  "ricci_nonzero_formulas": {
+    "R_00": "-(2*d(t, z)*Derivative(B(t, z), t)**2 + 2*d(t, z)*Derivative(B(t, z), (t, 2)) + 2*d(t, z)*Derivative(P(t, z), t)**2 + Derivative(d(t, z), (t, 2)))/d(t, z)",
+    "R_01": "-2*(d(t, z)*Derivative(B(t, z), t)*Derivative(B(t, z), z) + d(t, z)*Derivative(P(t, z), t)*Derivative(P(t, z), z) + d(t, z)*Derivative(B(t, z), t, z) - Derivative(B(t, z), z)*Derivative(d(t, z), t))/d(t, z)",
+    "R_11": "-(-2*d(t, z)**2*Derivative(B(t, z), t)*Derivative(d(t, z), t) - d(t, z)**2*Derivative(d(t, z), (t, 2)) + 2*d(t, z)*Derivative(B(t, z), z)**2 + 2*d(t, z)*Derivative(B(t, z), (z, 2)) + 2*d(t, z)*Derivative(P(t, z), z)**2 - 2*Derivative(B(t, z), z)*Derivative(d(t, z), z))/d(t, z)",
+    "R_22": "(2*d(t, z)**3*Derivative(B(t, z), t)**2 + 2*d(t, z)**3*Derivative(B(t, z), t)*Derivative(P(t, z), t) + d(t, z)**3*Derivative(B(t, z), (t, 2)) + d(t, z)**3*Derivative(P(t, z), (t, 2)) + d(t, z)**2*Derivative(B(t, z), t)*Derivative(d(t, z), t) + d(t, z)**2*Derivative(P(t, z), t)*Derivative(d(t, z), t) - 2*d(t, z)*Derivative(B(t, z), z)**2 - 2*d(t, z)*Derivative(B(t, z), z)*Derivative(P(t, z), z) - d(t, z)*Derivative(B(t, z), (z, 2)) - d(t, z)*Derivative(P(t, z), (z, 2)) + Derivative(B(t, z), z)*Derivative(d(t, z), z) + Derivative(P(t, z), z)*Derivative(d(t, z), z))*exp(2*B(t, z))*exp(2*P(t, z))/d(t, z)**3",
+    "R_33": "(2*d(t, z)**3*Derivative(B(t, z), t)**2 - 2*d(t, z)**3*Derivative(B(t, z), t)*Derivative(P(t, z), t) + d(t, z)**3*Derivative(B(t, z), (t, 2)) - d(t, z)**3*Derivative(P(t, z), (t, 2)) + d(t, z)**2*Derivative(B(t, z), t)*Derivative(d(t, z), t) - d(t, z)**2*Derivative(P(t, z), t)*Derivative(d(t, z), t) - 2*d(t, z)*Derivative(B(t, z), z)**2 + 2*d(t, z)*Derivative(B(t, z), z)*Derivative(P(t, z), z) - d(t, z)*Derivative(B(t, z), (z, 2)) + d(t, z)*Derivative(P(t, z), (z, 2)) + Derivative(B(t, z), z)*Derivative(d(t, z), z) - Derivative(P(t, z), z)*Derivative(d(t, z), z))*exp(2*B(t, z))*exp(-2*P(t, z))/d(t, z)**3"
+  },
+  "scalar_curvature": "2*(3*d(t, z)**3*Derivative(B(t, z), t)**2 + 2*d(t, z)**3*Derivative(B(t, z), (t, 2)) + d(t, z)**3*Derivative(P(t, z), t)**2 + 2*d(t, z)**2*Derivative(B(t, z), t)*Derivative(d(t, z), t) + d(t, z)**2*Derivative(d(t, z), (t, 2)) - 3*d(t, z)*Derivative(B(t, z), z)**2 - 2*d(t, z)*Derivative(B(t, z), (z, 2)) - d(t, z)*Derivative(P(t, z), z)**2 + 2*Derivative(B(t, z), z)*Derivative(d(t, z), z))/d(t, z)**3",
+  "nonaffine_geodesic_linearisation_z_x_y": [
+    "(v_x - v_y)*(v_x + v_y)*(v_z*Derivative(P(t, z), t) + Derivative(P(t, z), z))",
+    "v_x*(v_x**2*Derivative(P(t, z), t) - v_y**2*Derivative(P(t, z), t) - 2*v_z*Derivative(P(t, z), z) - 2*Derivative(P(t, z), t))",
+    "v_y*(v_x**2*Derivative(P(t, z), t) - v_y**2*Derivative(P(t, z), t) + 2*v_z*Derivative(P(t, z), z) + 2*Derivative(P(t, z), t))"
+  ],
+  "collision_constant_fourth_power": "8*sqrt(3)/5",
+  "collision_constant_decimal": "1.2902389624077885849665352545134273532063905153583",
+  "scope": "Exact symbolic identities only. This replay does not by itself certify PDE existence, asymptotic error constants, or a global singularity."
+}

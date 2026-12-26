@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+deposit/replay/four_rows/constants_results.json
+deposit/replay/collision/collision_cas_results.json

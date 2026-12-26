@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "scope": "Exact scalar and four-row arithmetic only; analytic and physical proofs remain separate.",
+  "scalar_rule": {
+    "r": "-11 + 2*sqrt(30)",
+    "positive_weight_constants": [
+      "-39 + 36*sqrt(30)/5",
+      "-828 + 756*sqrt(30)/5"
+    ],
+    "matching_checks": [
+      "C^0 at first and repeated knots",
+      "C^1 at first and repeated knots",
+      "C^2 at first and repeated knots"
+    ],
+    "moments_0_to_3": [
+      "0",
+      "0",
+      "0",
+      "6"
+    ],
+    "total_variation": "6/5",
+    "kernel_L1_norm": "3/4",
+    "moment_repair_determinant": "12",
+    "euler_sup_norm": "5/24",
+    "euler_third_derivative_at_zero": "1",
+    "euler_fourth_derivative_absolute_value": "1",
+    "measured_equality_contribution": "1/4",
+    "bias_equality_contribution": "3/4",
+    "scalar_constant_fourth_power": "24/5",
+    "quartered_noise_fourth_power": "6/5"
+  },
+  "optimisation": {
+    "radius_bound": "(3/10)*sigma*tau*c**(-3)+(3/4)*c",
+    "optimal_scale_fourth_power": "(6/5)*sigma*tau",
+    "optimal_value_equals_scale": true,
+    "measured_fraction": "1/4",
+    "bias_fraction": "3/4"
+  },
+  "rows": [
+    {
+      "key": "fixed_axis",
+      "class": "One direction, one polarisation axis",
+      "sigma": "1",
+      "tau": "1",
+      "fourth_power": "6/5",
+      "constant_60_digits": "1.04663513939210555578346237748728324589488805989262084685274",
+      "upper_measured_coefficient": "3/10",
+      "upper_bias_coefficient": "3/4",
+      "equality_row_diameter": "2",
+      "physical_lower_fourth_power": "6/5",
+      "decimal_enclosure": {
+        "lower": "1.0466351393921055",
+        "upper": "1.0466351393921056",
+        "width": "1/10000000000000000",
+        "certificate": "rational fourth powers",
+        "lower_positive_residual": "4093279261653019535121317113781591928722264559/16000000000000000000000000000000000000000000000000000000000000",
+        "upper_positive_residual": "1933885444686721233499730050050757814065921/9536743164062500000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "A",
+      "class": "One direction, arbitrary polarisation",
+      "sigma": "1",
+      "tau": "2*sqrt(3)/3",
+      "fourth_power": "4*sqrt(3)/5",
+      "constant_60_digits": "1.08495731830938157792452795312644626307540042875390030729214",
+      "upper_measured_coefficient": "sqrt(3)/5",
+      "upper_bias_coefficient": "3/4",
+      "equality_row_diameter": "2",
+      "physical_lower_fourth_power": "4*sqrt(3)/5",
+      "decimal_enclosure": {
+        "lower": "1.0849573183093815",
+        "upper": "1.0849573183093816",
+        "width": "1/10000000000000000",
+        "certificate": "rational eighth powers",
+        "lower_positive_residual": "282418217440688866035013763289578804073508969675670956468461722453967742483482538896508693702985830372869279/256000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "upper_positive_residual": "1862810448303582871954928507118778224407104528121388393917586327335140407080608542785009766324038632217281/5960464477539062500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "B",
+      "class": "Either sense on a line, or any plane direction",
+      "sigma": "2",
+      "tau": "1",
+      "fourth_power": "12/5",
+      "constant_60_digits": "1.24466595457695666581188865944034188311620060915706346443987",
+      "upper_measured_coefficient": "3/5",
+      "upper_bias_coefficient": "3/4",
+      "equality_row_diameter": "2",
+      "physical_lower_fourth_power": "12/5",
+      "decimal_enclosure": {
+        "lower": "1.2446659545769566",
+        "upper": "1.2446659545769567",
+        "width": "1/10000000000000000",
+        "certificate": "rational fourth powers",
+        "lower_positive_residual": "317250849920493629396940103589883319077004646079/625000000000000000000000000000000000000000000000000000000000000",
+        "upper_positive_residual": "2636899223140758239605146151952427782462262165121/10000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "key": "C",
+      "class": "Collisions on one axis",
+      "sigma": "2",
+      "tau": "2*sqrt(3)/3",
+      "fourth_power": "8*sqrt(3)/5",
+      "constant_60_digits": "1.29023896240778858496653525451342735320639051535828208313550",
+      "upper_measured_coefficient": "2*sqrt(3)/5",
+      "upper_bias_coefficient": "3/4",
+      "equality_row_diameter": "2",
+      "physical_lower_fourth_power": "8*sqrt(3)/5",
+      "decimal_enclosure": {
+        "lower": "1.2902389624077885",
+        "upper": "1.2902389624077886",
+        "width": "1/10000000000000000",
+        "certificate": "rational eighth powers",
+        "lower_positive_residual": "1035783357969288433333113514834225318032840213346362940478618123326006975968908536252737058952533773080480319/256000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "upper_positive_residual": "279640566130759526292484142928854596311194206993899294307229164764738417711437399384202124351928693877964896001/390625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ],
+  "strict_common_direction_comparison": {
+    "new_sharp_common_direction_fourth_power": "4*sqrt(3)/5",
+    "older_pairwise_then_Jung_fourth_power": "32/15",
+    "B_fourth_power": "12/5",
+    "both_common_direction_bounds_strictly_below_B": true
+  },
+  "interpretation": {
+    "factors_are_independent_presence_flags": false,
+    "factors_must_be_jointly_attained_in_one_compatible_cloud": true,
+    "exactly_parallel_one_sense_row_is_wave_independent": true,
+    "factor_two_response_is_near_aligned_fixed_phase_increment_limit": true
+  },
+  "si_example": {
+    "D_per_second_cubed": "1/1000000000",
+    "delta_seconds": "1/1000000000000000",
+    "recovery_scale_seconds": "sqrt(10)/100",
+    "B_error_per_second_squared": "240**(1/4) * 10**(-11)",
+    "B_error_mantissa_enclosure": {
+      "lower": "3.9359793425308608",
+      "upper": "3.9359793425308609",
+      "width": "1/10000000000000000",
+      "certificate": "rational fourth powers",
+      "lower_positive_residual": "5390389519486064227373841734801935859523519/596046447753906250000000000000000000000000000000000000000",
+      "upper_positive_residual": "153467989821661167284131143666051426234655520444161/10000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "timing_improvement_factor": "10000",
+    "tide_improvement_factor": "10"
+  }
+}

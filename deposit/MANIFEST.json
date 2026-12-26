@@ -1,0 +1,49 @@
+{
+  "title": "A fourth-root law for tidal recovery from clocks",
+  "author": "Dale James Raymond",
+  "version": "1.0.0",
+  "manuscript_date": "2026-12-26",
+  "reserved_doi": "10.5281/zenodo.25651887",
+  "files": [
+    {
+      "path": "Fourth_Root_Law_Tidal_Recovery_v1_0_0.pdf",
+      "bytes": 446295,
+      "sha256": "932092ae4a8e7e4c2cf43820c122e2a585f4e638f6a390ac14cb95c57238e2f7"
+    },
+    {
+      "path": "Fourth_Root_Law_Tidal_Recovery_v1_0_0.tex",
+      "bytes": 251932,
+      "sha256": "2c2554df79e0574cf4d40abad037f528022bba37e2fac7cf918fe4701ea2a4dd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2710,
+      "sha256": "65e254cbfaff8c96ac4ba69fa31ed3cf43846adaaf83f95517af0c16a7fb3948"
+    },
+    {
+      "path": "replay/collision/collision_cas.py",
+      "bytes": 7460,
+      "sha256": "ab7b3ba00e967ecb22a51666168930c010cac828848f4604dd2f0f741f1498ce"
+    },
+    {
+      "path": "replay/collision/expected_collision_cas_results.json",
+      "bytes": 4090,
+      "sha256": "079548518af9ea54744ff52b234abaa90a91b77ed2013fa44ee6ca57cb747b33"
+    },
+    {
+      "path": "replay/four_rows/constants_producer.py",
+      "bytes": 10393,
+      "sha256": "a03e41bb50355aa1bd368d9ddd046c98503ce9266b37e23478ecd9a76a84e42b"
+    },
+    {
+      "path": "replay/four_rows/expected_constants_results.json",
+      "bytes": 6677,
+      "sha256": "8f2cb44f7828623ea245738f49a4373ab119278c3ad34efa3f64e1aeab3c4ccb"
+    },
+    {
+      "path": "replay/run_replay.py",
+      "bytes": 1135,
+      "sha256": "21378be3178b260f37e75dbc0751213f5292172977fc94cde05ac2f331f8b139"
+    }
+  ]
+}
